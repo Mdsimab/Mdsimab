@@ -1,78 +1,18 @@
-<h1 align="center">Hi 👋, I'm Simab Anwar</h1>
-<h3 align="center">Passionate Full Stack MERN Developer from India</h3>
+# 💫 About Me:
+<br>Passionate Full Stack MERN Developer from India with a strong interest in building scalable and user-friendly web applications. Skilled in React.js, Node.js, Express.js, and MongoDB, with hands-on experience developing real-world full-stack projects and RESTful APIs.<br>Currently exploring DevOps and cloud technologies, including Docker, Kubernetes, and CI/CD, to strengthen deployment and system design skills. Enthusiastic about learning new technologies, contributing to open source, and solving real-world problems through software development.
 
-<p align="center">
-  🚀 Building scalable web applications <br>
-  🌱 Currently learning DevOps & Cloud Technologies <br>
-  💡 Interested in Full Stack Development, AI, and System Design
-</p>
 
----
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/@me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/simab-anwar/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:simabanwar04@gmail.com) 
 
-## 👨‍💻 About Me
-
-- 🔭 I’m currently working on **Full Stack MERN Projects**
-- 🌱 I’m currently learning **DevOps, Docker, Kubernetes & CI/CD**
-- 👯 I’m looking to collaborate on **Open Source and MERN Stack Projects**
-- 💬 Ask me about **React.js, Node.js, Express.js, MongoDB, JavaScript**
-- ⚡ Fun fact: I enjoy building real-world projects and exploring new technologies
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Mdsimab&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Mdsimab&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mdsimab&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Mdsimab&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠️ Tech Stack
-
-### Frontend
-- React.js
-- JavaScript
-- Tailwind CSS
-- Shadcn UI
-- HTML5 & CSS3
-
-### Backend
-- Node.js
-- Express.js
-- REST APIs
-- JWT Authentication
-
-### Database
-- MongoDB
-- Supabase
-
-### Tools & Platforms
-- Git & GitHub
-- Postman
-- VS Code
-- Render
-- Socket.io
-
-### Currently Exploring
-- Docker
-- Kubernetes
-- CI/CD
-- AWS
-- DevOps
-
----
-
-## 🚀 Featured Projects
-
-### 💬 Speaky
-Real-time chat application built using MERN Stack and Socket.io with JWT authentication.
-
-### 📊 Sorting Visualizer
-Interactive sorting visualizer demonstrating multiple algorithms with animations.
-
-### 💼 Hirrd
-Modern full-stack job portal with Clerk authentication and Supabase backend.
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: www.linkedin.com/in/simab-anwar
-- GitHub: https://github.com/Mdsimab
-- Email: simabanwar04@gmail.com
-
----
-
-⭐️ From [Mdsimab](https://github.com/Mdsimab)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
